@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'core/theme/colors.dart';
 import 'presentation/pages/menu_home.dart';
+import 'presentation/widgets/orientation_warning.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -18,7 +19,7 @@ class MyApp extends StatelessWidget {
           foregroundColor: Colors.white,
         ),
       ),
-      home: const MenuHome(),
+      home: const OrientationWarning(child: MenuHome()),
     );
   }
 }
